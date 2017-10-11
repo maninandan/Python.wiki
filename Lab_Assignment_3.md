@@ -4,6 +4,8 @@ Q1:
 
 Q2:
 
+![](https://github.com/maninandan/Python/blob/master/Lab_Assignment_3/Documentation/Q2.PNG)
+
 Q3:
 
 ![](https://github.com/maninandan/Python/blob/master/Lab_Assignment_3/Documentation/Q3.PNG)
