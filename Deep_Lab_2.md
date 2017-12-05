@@ -1,4 +1,4 @@
-Training and classifying the data using CNN model
+Training and classifying the Kaggle Crime data using CNN model
 
 ![](https://github.com/maninandan/Python/blob/master/Deep_Learning/Lab_2/Documentation/img_1.PNG)
 
