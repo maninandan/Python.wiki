@@ -1,10 +1,13 @@
 Comparing 3 models and selectting which model best fits for the dataset
 
 Implementing CNN model:
+![](https://github.com/maninandan/Python/blob/master/Deep_Learning/Lab_3/Documentation/1.png)
 
 Implementing LSTM model:
+![](https://github.com/maninandan/Python/blob/master/Deep_Learning/Lab_3/Documentation/2.png)
 
 Implementing RNN model:
+![](https://github.com/maninandan/Python/blob/master/Deep_Learning/Lab_3/Documentation/3.png)
 
 
 Conclusion:
